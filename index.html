@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facility Tracker</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tracker">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #1a1a2e;
+    color: #fff;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .header p {
+    font-size: 14px;
+    opacity: 0.6;
+  }
+
+  .grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    padding: 28px 16px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+  .card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .card:active {
+    transform: scale(0.97);
+  }
+
+  .card-stl { background: linear-gradient(135deg, #002244, #003366); }
+  .card-cda { background: linear-gradient(135deg, #1a4d2e, #2d6a4f); }
+
+  .card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 18px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+
+  .card .label {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .card .sublabel {
+    font-size: 11px;
+    opacity: 0.7;
+    text-align: center;
+  }
+
+  .logo {
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 12px;
+    opacity: 0.8;
+  }
+
+  @media (max-width: 460px) {
+    .grid { flex-direction: column; align-items: center; }
+    .card { width: 80%; max-width: 280px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <svg class="logo" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+    <path d="M96 38 L148 78 L148 145 L44 145 L44 78 Z" fill="#3d5a80" stroke="#5a8cbe" stroke-width="2"/>
+    <path d="M96 28 L158 75 L152 80 L96 38 L40 80 L34 75 Z" fill="#5a8cbe"/>
+    <rect x="82" y="105" width="28" height="40" rx="3" fill="#e8c547"/>
+    <rect x="54" y="88" width="20" height="18" rx="2" fill="#e8c547" opacity="0.8"/>
+    <rect x="118" y="88" width="20" height="18" rx="2" fill="#e8c547" opacity="0.8"/>
+    <path d="M96 62 C96 56, 106 50, 110 56 C114 50, 124 56, 118 66 L96 82 L74 66 C68 56, 78 50, 82 56 C86 50, 96 56, 96 62Z" fill="#e74c3c" opacity="0.85"/>
+  </svg>
+  <h1>Facility Visit Tracker</h1>
+  <p>Emerald Capital Estates</p>
+</div>
+
+<div class="grid">
+  <a class="card card-stl" href="https://script.google.com/macros/s/AKfycbwsnZDMxhaHIgRBE7m2CBe3GBl66RWlN4NYuMRO5Q84-NnSuWvPPpHCBYQyV6m9bmjppw/exec">
+    <img src="stl-icon-192.png" alt="STL">
+    <div class="label">St. Louis</div>
+    <div class="sublabel">St. Charles County</div>
+  </a>
+
+  <a class="card card-cda" href="https://script.google.com/macros/s/AKfycbxqO8ZkYEkPpgLxxhw1OnTCK4dRXyPo47-BxSk3YHllCOGNLbte21HpbyAKiyWjcmfZ/exec">
+    <img src="cda-icon-192.png" alt="CDA">
+    <div class="label">Coeur d'Alene</div>
+    <div class="sublabel">Kootenai County</div>
+  </a>
+</div>
+
+</body>
+</html>
